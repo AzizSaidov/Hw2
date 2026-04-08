@@ -1,0 +1,8 @@
+.venv
+db.sqlite3
+bank.py
+.env
+__pycache__/
+*.pyc
+migrations
+__init__.py
